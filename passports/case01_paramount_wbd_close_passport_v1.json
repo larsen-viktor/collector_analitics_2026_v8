@@ -1,0 +1,124 @@
+{
+  "forecast_question": "Будет ли до 30 ноября 2026 года официально объявлено о закрытии (завершении) сделки по приобретению Warner Bros. Discovery компанией Paramount Skydance?",
+  "resolution_criterion": "ДА, если до срока компании объявили о закрытии сделки (пресс-релиз или форма 8-K о завершении приобретения). Подписание соглашения, одобрения регуляторов и заявления об ожидаемом закрытии не считаются. Иначе НЕТ.",
+  "deadline": "2026-11-30",
+  "as_of": "2026-06-30",
+  "geography": "США, Европа; источники на английском и русском",
+  "subject": "acquisition of Warner Bros. Discovery by Paramount Skydance",
+  "verification_source": "пресс-релизы компаний, формы 8-K на sec.gov",
+  "search_query": "(Paramount OR Skydance) (\"Warner Bros\" OR \"Warner Bros. Discovery\") (merger OR acquisition OR deal OR takeover)",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(Paramount OR Skydance) (\"Warner Bros\" OR \"Warner Bros. Discovery\") (merger OR acquisition OR deal OR takeover)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "регуляторы и суды",
+      "lang": "en",
+      "query": "(Paramount OR Skydance) (\"Warner Bros\") (antitrust OR DOJ OR \"European Commission\" OR approval OR lawsuit)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "акционеры и закрытие",
+      "lang": "en",
+      "query": "(\"Warner Bros. Discovery\") (shareholder OR vote OR closing OR \"expected to close\")",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(Paramount OR Skydance) (Warner) (слияние OR сделка OR поглощение)"
+    }
+  ],
+  "entities": [
+    "Paramount Skydance",
+    "Warner Bros. Discovery",
+    "David Ellison",
+    "David Zaslav",
+    "Netflix",
+    "CNN",
+    "HBO Max"
+  ],
+  "aliases": [
+    "Paramount",
+    "Skydance",
+    "WBD",
+    "Warner Bros"
+  ],
+  "exclude_terms": [
+    "trailer",
+    "box office",
+    "review",
+    "рецензи"
+  ],
+  "must_have": [
+    [
+      "paramount",
+      "skydance",
+      "warner",
+      "wbd"
+    ],
+    [
+      "merger",
+      "acquisition",
+      "deal",
+      "takeover",
+      "bid",
+      "слиян",
+      "сделк",
+      "поглощ"
+    ]
+  ],
+  "themes": {
+    "Условия сделки": [
+      "offer",
+      "bid",
+      "per share",
+      "deal",
+      "acquisition",
+      "merger"
+    ],
+    "Регуляторы и суды": [
+      "antitrust",
+      "doj",
+      "regulator",
+      "approval",
+      "lawsuit",
+      "court",
+      "european commission"
+    ],
+    "Акционеры": [
+      "shareholder",
+      "vote",
+      "stockholder"
+    ],
+    "Конкуренты и альтернативы": [
+      "netflix",
+      "comcast",
+      "counteroffer",
+      "competing"
+    ],
+    "Политика и СМИ": [
+      "trump",
+      "white house",
+      "senator",
+      "cnn",
+      "editorial"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180
+}

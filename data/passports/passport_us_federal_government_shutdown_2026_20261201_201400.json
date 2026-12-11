@@ -1,0 +1,128 @@
+{
+  "forecast_question": "Начнётся ли в период с 1 июля по 31 октября 2026 года приостановка работы федерального правительства США из-за отсутствия финансирования (shutdown)?",
+  "resolution_criterion": "ДА, если в период с 1 июля по 31 октября 2026 года наступит официальный перерыв в финансировании (lapse in appropriations), полный или частичный, и федеральные ведомства начнут процедуры остановки. Угрозы шатдауна, переговоры и принятые, но не вступившие меры не считаются. Иначе НЕТ.",
+  "deadline": "2026-10-31",
+  "as_of": "2026-06-30",
+  "geography": "США; источники на английском и русском",
+  "subject": "US federal government shutdown 2026",
+  "verification_source": "congress.gov, OMB, whitehouse.gov",
+  "search_query": "(\"government shutdown\") (October OR \"September 30\" OR \"fiscal year 2027\" OR deadline)",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(\"government shutdown\") (October OR \"September 30\" OR \"fiscal year 2027\" OR deadline)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "бюджет",
+      "lang": "en",
+      "query": "(Congress) (appropriations OR \"continuing resolution\" OR \"spending bill\") (shutdown OR deadline)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "выборы",
+      "lang": "en",
+      "query": "(Senate OR House) (\"funding bill\" OR \"stopgap\") (midterms OR \"before the election\")",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(Конгресс) (шатдаун OR \"остановка правительства\" OR бюджет)"
+    }
+  ],
+  "entities": [
+    "Congress",
+    "Senate",
+    "House",
+    "OMB",
+    "appropriations"
+  ],
+  "aliases": [
+    "shutdown",
+    "lapse in appropriations",
+    "шатдаун"
+  ],
+  "exclude_terms": [],
+  "must_have": [
+    [
+      "shutdown",
+      "appropriations",
+      "funding",
+      "stopgap",
+      "continuing resolution",
+      "шатдаун",
+      "бюджет"
+    ],
+    [
+      "congress",
+      "senate",
+      "house",
+      "federal",
+      "конгресс",
+      "сенат"
+    ]
+  ],
+  "themes": {
+    "Сроки и дедлайны": [
+      "deadline",
+      "september 30",
+      "october 1",
+      "fiscal year",
+      "expire"
+    ],
+    "Законопроекты": [
+      "appropriations",
+      "continuing resolution",
+      "stopgap",
+      "omnibus",
+      "minibus"
+    ],
+    "Позиции партий": [
+      "democrats",
+      "republicans",
+      "leadership",
+      "filibuster",
+      "demands"
+    ],
+    "Последствия": [
+      "furlough",
+      "federal workers",
+      "services",
+      "airports"
+    ],
+    "Политический контекст": [
+      "midterms",
+      "election",
+      "trump",
+      "white house",
+      "veto"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180,
+  "languages": [],
+  "bing_news": false,
+  "desired_data": [],
+  "trusted_domains": [],
+  "research_directions": {
+    "main": [],
+    "additional": [],
+    "background": []
+  },
+  "passport_version": "1.0",
+  "created_at": "2026-12-01T20:14:00.317181+00:00",
+  "passport_id": "us_federal_government_shutdown_2026_20261201_201400"
+}

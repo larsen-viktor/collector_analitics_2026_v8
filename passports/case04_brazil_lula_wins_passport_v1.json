@@ -1,0 +1,122 @@
+{
+  "forecast_question": "Победит ли Луис Инасиу Лула да Силва на президентских выборах в Бразилии в 2026 году (по итогам второго тура, если он потребуется)?",
+  "resolution_criterion": "ДА, если Высший избирательный суд Бразилии (TSE) объявит Лулу победителем президентских выборов 2026 года до срока. Иначе НЕТ.",
+  "deadline": "2026-11-30",
+  "as_of": "2026-06-30",
+  "geography": "Бразилия; источники на английском, португальском и русском",
+  "subject": "Brazil 2026 presidential election",
+  "verification_source": "TSE (tse.jus.br)",
+  "search_query": "(Lula) (Brazil) (election OR poll OR candidacy OR reelection)",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(Lula) (Brazil) (election OR poll OR candidacy OR reelection)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "соперники",
+      "lang": "en",
+      "query": "(Bolsonaro) (Brazil) (poll OR candidate OR election OR \"right-wing\")",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "опросы",
+      "lang": "pt",
+      "query": "(Lula) (pesquisa OR eleição) (Datafolha OR Quaest OR Genial)"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(Лула OR Бразилия) (выборы OR опрос OR кандидат)"
+    }
+  ],
+  "entities": [
+    "Lula",
+    "Bolsonaro",
+    "Brazil",
+    "Workers' Party",
+    "Liberal Party",
+    "TSE"
+  ],
+  "aliases": [
+    "Luiz Inácio Lula da Silva",
+    "Лула"
+  ],
+  "exclude_terms": [
+    "football",
+    "futebol",
+    "copa do mundo",
+    "world cup"
+  ],
+  "must_have": [
+    [
+      "lula",
+      "bolsonaro",
+      "brazil",
+      "brasil",
+      "бразил",
+      "лула"
+    ],
+    [
+      "election",
+      "poll",
+      "eleição",
+      "pesquisa",
+      "candidat",
+      "выбор",
+      "опрос"
+    ]
+  ],
+  "themes": {
+    "Опросы": [
+      "poll",
+      "survey",
+      "datafolha",
+      "quaest",
+      "pesquisa",
+      "approval"
+    ],
+    "Кандидаты": [
+      "candidate",
+      "candidacy",
+      "nominee",
+      "running mate",
+      "coalition"
+    ],
+    "Экономика и инфляция": [
+      "inflation",
+      "economy",
+      "interest rate",
+      "unemployment",
+      "tariff"
+    ],
+    "Суды и право": [
+      "court",
+      "supreme",
+      "ineligible",
+      "tse",
+      "investigation"
+    ],
+    "Международное влияние": [
+      "trump",
+      "united states",
+      "tariffs",
+      "brics",
+      "china"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180
+}

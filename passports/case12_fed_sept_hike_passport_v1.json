@@ -1,0 +1,115 @@
+{
+  "forecast_question": "Повысит ли FOMC целевой диапазон ставки по федеральным фондам на заседании 15–16 сентября 2026 года?",
+  "resolution_criterion": "ДА, если в официальном заявлении FOMC по итогам заседания 15–16 сентября 2026 года объявлено повышение целевого диапазона ставки. Сохранение или снижение ставки, заявления членов Комитета и ожидания рынка не считаются. Иначе НЕТ.",
+  "deadline": "2026-09-30",
+  "as_of": "2026-08-25",
+  "geography": "США; источники на английском и русском",
+  "subject": "Federal Reserve September 2026 meeting",
+  "verification_source": "federalreserve.gov (заявление FOMC)",
+  "search_query": "(Federal Reserve OR FOMC OR Fed) (\"rate hike\" OR \"rate cut\" OR \"interest rates\" OR \"hold rates\") (September)",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(Federal Reserve OR FOMC OR Fed) (\"rate hike\" OR \"rate cut\" OR \"interest rates\" OR \"hold rates\") (September)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "Джексон-Хоул",
+      "lang": "en",
+      "query": "(Jackson Hole OR \"Fed chair\") (speech OR remarks OR signal) (rates)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "данные",
+      "lang": "en",
+      "query": "(inflation OR CPI OR PCE OR jobs OR payrolls) (Federal Reserve OR Fed) (September meeting OR expectations)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(ФРС OR Федрезерв) (ставка OR повышение OR снижение OR сентябрь)"
+    }
+  ],
+  "entities": [
+    "Federal Reserve",
+    "FOMC",
+    "Fed chair",
+    "inflation",
+    "Treasury yields"
+  ],
+  "aliases": [
+    "Fed",
+    "Федрезерв",
+    "ФРС"
+  ],
+  "exclude_terms": [
+    "mortgage rates today",
+    "student loan"
+  ],
+  "must_have": [
+    [
+      "fed",
+      "federal reserve",
+      "fomc",
+      "фрс",
+      "федрезерв"
+    ],
+    [
+      "rate",
+      "interest",
+      "ставк"
+    ]
+  ],
+  "themes": {
+    "Решения и ставка": [
+      "rate cut",
+      "rate hike",
+      "hold",
+      "target range",
+      "federal funds"
+    ],
+    "Инфляция": [
+      "inflation",
+      "cpi",
+      "pce",
+      "prices",
+      "tariff",
+      "oil"
+    ],
+    "Рынок труда": [
+      "jobs",
+      "unemployment",
+      "payrolls",
+      "labor market"
+    ],
+    "Руководство Fed": [
+      "chair",
+      "governor",
+      "nominee",
+      "jackson hole",
+      "independence"
+    ],
+    "Рынки": [
+      "yield",
+      "treasury",
+      "fedwatch",
+      "futures",
+      "dollar"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180
+}

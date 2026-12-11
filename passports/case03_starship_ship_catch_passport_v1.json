@@ -1,0 +1,118 @@
+{
+  "forecast_question": "Будет ли до 30 ноября 2026 года верхняя ступень Starship поймана механическими руками башни после орбитального полёта?",
+  "resolution_criterion": "ДА, если до срока SpaceX официально сообщила о поимке верхней ступени Starship башней запуска после возвращения с орбиты. Поимка только ускорителя, посадка в океан и приводнение не считаются. Иначе НЕТ.",
+  "deadline": "2026-11-30",
+  "as_of": "2026-06-30",
+  "geography": "США (Starbase, Техас); источники на английском и русском",
+  "subject": "Starship upper stage tower catch",
+  "verification_source": "сообщения SpaceX (spacex.com, X), FAA",
+  "search_query": "(Starship) (catch OR \"tower catch\" OR chopsticks OR \"ship catch\")",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(Starship) (catch OR \"tower catch\" OR chopsticks OR \"ship catch\")",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "полёты",
+      "lang": "en",
+      "query": "(Starship) (orbital OR orbit OR \"next flight\" OR launch) (SpaceX)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "лицензии",
+      "lang": "en",
+      "query": "(Starship) (FAA OR license OR approval OR \"launch date\" OR static fire)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(Starship OR Старшип) (Starbase OR запуск OR ловля OR башня)"
+    }
+  ],
+  "entities": [
+    "Starship",
+    "SpaceX",
+    "Starbase",
+    "Super Heavy",
+    "FAA",
+    "Elon Musk"
+  ],
+  "aliases": [
+    "Starship",
+    "Super Heavy"
+  ],
+  "exclude_terms": [
+    "starship troopers",
+    "star trek"
+  ],
+  "must_have": [
+    [
+      "starship",
+      "super heavy"
+    ],
+    [
+      "spacex",
+      "starbase",
+      "launch",
+      "catch",
+      "flight",
+      "orbit"
+    ]
+  ],
+  "themes": {
+    "Поимка и возврат": [
+      "catch",
+      "chopsticks",
+      "tower",
+      "return",
+      "recovery",
+      "reuse"
+    ],
+    "Орбитальные полёты": [
+      "orbit",
+      "orbital",
+      "flight",
+      "launch",
+      "payload",
+      "starlink"
+    ],
+    "Регулирование": [
+      "faa",
+      "license",
+      "approval",
+      "investigation",
+      "mishap"
+    ],
+    "Техника": [
+      "heat shield",
+      "engine",
+      "raptor",
+      "booster",
+      "static fire",
+      "v3"
+    ],
+    "Цели": [
+      "moon",
+      "artemis",
+      "mars",
+      "hls",
+      "lander"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180
+}

@@ -1,0 +1,125 @@
+{
+  "forecast_question": "Будет ли на любом заседании FOMC с 1 июля по 31 октября 2026 года снижен целевой диапазон ставки по федеральным фондам?",
+  "resolution_criterion": "ДА, если в официальном заявлении FOMC по итогам любого заседания в период с 1 июля по 31 октября 2026 года объявлено снижение целевого диапазона ставки. Сохранение или повышение ставки, заявления членов Комитета и ожидания рынка не считаются. Иначе НЕТ.",
+  "deadline": "2026-10-31",
+  "as_of": "2026-06-30",
+  "geography": "США; источники на английском и русском",
+  "subject": "Federal Reserve interest rate decisions",
+  "verification_source": "federalreserve.gov (заявления FOMC)",
+  "search_query": "(Federal Reserve OR FOMC OR Fed) (\"rate cut\" OR \"rate hike\" OR \"interest rates\" OR \"hold rates\")",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(Federal Reserve OR FOMC OR Fed) (\"rate cut\" OR \"rate hike\" OR \"interest rates\" OR \"hold rates\")",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "протоколы и прогнозы",
+      "lang": "en",
+      "query": "(FOMC) (minutes OR projections OR \"dot plot\" OR dissent)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "инфляция и рынок труда",
+      "lang": "en",
+      "query": "(inflation OR CPI OR PCE OR jobs) (Federal Reserve OR Fed) (outlook OR expectations)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(ФРС OR Федрезерв) (ставка OR снижение OR повышение)"
+    }
+  ],
+  "entities": [
+    "Federal Reserve",
+    "FOMC",
+    "Fed chair",
+    "Treasury yields",
+    "inflation"
+  ],
+  "aliases": [
+    "Fed",
+    "Федрезерв",
+    "ФРС"
+  ],
+  "exclude_terms": [
+    "mortgage rates today",
+    "student loan"
+  ],
+  "must_have": [
+    [
+      "fed",
+      "federal reserve",
+      "fomc",
+      "фрс",
+      "федрезерв"
+    ],
+    [
+      "rate",
+      "interest",
+      "ставк"
+    ]
+  ],
+  "themes": {
+    "Решения и ставка": [
+      "rate cut",
+      "rate hike",
+      "hold",
+      "target range",
+      "federal funds"
+    ],
+    "Инфляция": [
+      "inflation",
+      "cpi",
+      "pce",
+      "prices",
+      "tariff"
+    ],
+    "Рынок труда": [
+      "jobs",
+      "unemployment",
+      "payrolls",
+      "labor market"
+    ],
+    "Руководство Fed": [
+      "chair",
+      "governor",
+      "nominee",
+      "independence"
+    ],
+    "Рынки": [
+      "yield",
+      "treasury",
+      "fedwatch",
+      "futures",
+      "dollar"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180,
+  "languages": [],
+  "bing_news": false,
+  "desired_data": [],
+  "trusted_domains": [],
+  "research_directions": {
+    "main": [],
+    "additional": [],
+    "background": []
+  },
+  "passport_version": "1.0",
+  "created_at": "2026-12-01T13:19:06.447131+00:00",
+  "passport_id": "federal_reserve_interest_rate_decisions_20261201_131906"
+}

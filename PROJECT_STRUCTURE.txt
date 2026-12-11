@@ -1,0 +1,171 @@
+PROJECT: analitics_2026_v8
+PATH: C:\Users\boytsov\PycharmProjects\pythonProject\analytics\analitics_2026_v8
+
+analitics_2026_v8/
+├── analytics
+├── collectors
+├── data
+│   ├── passports
+│   │   ├── passport_acquisition_of_warner_bros_discovery_by_paramount_skydance_20261202_065030.json
+│   │   ├── passport_apple_foldable_iphone_20261201_205012.json
+│   │   ├── passport_bitcoin_price_all-time_high_20261201_193836.json
+│   │   ├── passport_brazil_2026_presidential_election_20261201_151745.json
+│   │   ├── passport_federal_reserve_interest_rate_decisions_20261201_131906.json
+│   │   ├── passport_federal_reserve_september_2026_meeting_20261203_103204.json
+│   │   ├── passport_israel_2026_knesset_election_20261201_171301.json
+│   │   ├── passport_openai_ipo_20261203_094607.json
+│   │   ├── passport_paramount_skydance_and_warner_bros_discovery_merger_20261130_164344.json
+│   │   ├── passport_paramount_skydance_and_warner_bros_discovery_merger_20261130_173637.json
+│   │   ├── passport_photography_equipment_trends_2026_20261127_101708.json
+│   │   ├── passport_photography_equipment_trends_2026_20261127_104052.json
+│   │   ├── passport_russia-ukraine_general_ceasefire_20261201_190837.json
+│   │   ├── passport_starship_upper_stage_tower_catch_20261201_134322.json
+│   │   ├── passport_swedish_election_20261207_084801.json
+│   │   ├── passport_swedish_election_20261209_115546.json
+│   │   ├── passport_swedish_election_20261209_120956.json
+│   │   ├── passport_swedish_general_election_2026_20261203_111354.json
+│   │   ├── passport_the_game_awards_20261209_140445.json
+│   │   ├── passport_the_game_awards_2026_20261209_125706.json
+│   │   ├── passport_unification_of_moldova_and_romania_20261128_101727.json
+│   │   ├── passport_us_federal_government_shutdown_2026_20261201_201400.json
+│   │   ├── passport_us_house_midterm_elections_2026_20261201_175335.json
+│   │   ├── passport_us_house_midterm_elections_2026_20261203_074657.json
+│   │   ├── passport_us_house_midterm_elections_2026_20261203_084603.json
+│   │   └── passport_us_senate_elections_2026_20261203_114007.json
+│   ├── processed
+│   ├── raw
+│   └── trends_v17.db
+├── docs
+├── forms
+│   ├── example_apple_launch.txt
+│   ├── sweden_light_blank.txt
+│   └── tga2026_light_blank.txt
+├── logs
+├── passports
+│   ├── case01_paramount_wbd_close_passport_v1.json
+│   ├── case02_fed_rate_cut_h2_passport_v1.json
+│   ├── case03_starship_ship_catch_passport_v1.json
+│   ├── case04_brazil_lula_wins_passport_v1.json
+│   ├── case05_israel_netanyahu_bloc_61_passport_v1.json
+│   ├── case06_us_house_democrats_majority_passport_v1.json
+│   ├── case06b_us_house_democrats_majority_asof0930_passport_v1.json
+│   ├── case07_apple_foldable_iphone_announced_passport_v1.json
+│   ├── case08_russia_ukraine_general_ceasefire_passport_v1.json
+│   ├── case09_bitcoin_new_ath_passport_v1.json
+│   ├── case10_us_government_shutdown_h2_passport_v1.json
+│   ├── case11_openai_ipo_trading_passport_v1.json
+│   ├── case12_fed_sept_hike_passport_v1.json
+│   ├── case13_light_passport_v1.json
+│   ├── case13_sweden_right_bloc_175_passport_v1.json
+│   ├── case14_us_senate_republicans_control_passport_v1.json
+│   ├── moldova_romania_unification_passport_v1.json
+│   ├── paramount_wbd_merger_passport.json
+│   ├── photo_equipment_trends_2026_passport_v1.json
+│   ├── tga2026_full_passport_v1.json
+│   └── tga2026_light_passport_v1.json
+├── reports
+│   ├── swedish_election_asof-2026-08-15_20261207T084801Z_dbe65a7a.json
+│   ├── swedish_election_asof-2026-08-15_20261207T084801Z_dbe65a7a_ai_pack.txt
+│   ├── swedish_election_asof-2026-08-15_20261207T084801Z_dbe65a7a_digest.txt
+│   ├── swedish_election_asof-2026-08-15_20261207T084801Z_dbe65a7a_dropped_off_topic.txt
+│   ├── swedish_election_asof-2026-08-15_20261209T120956Z_f21d8858.json
+│   ├── swedish_election_asof-2026-08-15_20261209T120956Z_f21d8858_ai_pack.txt
+│   ├── swedish_election_asof-2026-08-15_20261209T120956Z_f21d8858_digest.txt
+│   ├── swedish_election_asof-2026-08-15_20261209T120956Z_f21d8858_dropped_off_topic.txt
+│   ├── the_game_awards_2026_asof-2026-12-09_20261209T125706Z_4048f64b.json
+│   ├── the_game_awards_2026_asof-2026-12-09_20261209T125706Z_4048f64b_ai_pack.txt
+│   ├── the_game_awards_2026_asof-2026-12-09_20261209T125706Z_4048f64b_digest.txt
+│   ├── the_game_awards_2026_asof-2026-12-09_20261209T125706Z_4048f64b_dropped_off_topic.txt
+│   ├── the_game_awards_asof-2026-12-09_20261209T140445Z_cd0b269b.json
+│   ├── the_game_awards_asof-2026-12-09_20261209T140445Z_cd0b269b_ai_pack.txt
+│   ├── the_game_awards_asof-2026-12-09_20261209T140445Z_cd0b269b_digest.txt
+│   └── the_game_awards_asof-2026-12-09_20261209T140445Z_cd0b269b_dropped_off_topic.txt
+├── snapshots
+├── sources
+│   ├── __init__.py
+│   ├── bing.py
+│   ├── bloomberg.py
+│   ├── ddgs.py
+│   ├── federal_register.py
+│   ├── gdelt.py
+│   ├── google_news.py
+│   ├── launch_library.py
+│   ├── pages.py
+│   ├── prediction_markets.py
+│   ├── rss.py
+│   ├── thenextweb.py
+│   └── wikipedia.py
+├── tests
+│   ├── data
+│   │   ├── snapshot
+│   │   │   ├── photo
+│   │   │   │   ├── ai_pack.txt
+│   │   │   │   ├── console.txt
+│   │   │   │   ├── digest.txt
+│   │   │   │   ├── dropped_off_topic.txt
+│   │   │   │   ├── files.txt
+│   │   │   │   └── report.json
+│   │   │   └── sf
+│   │   │       ├── ai_pack.txt
+│   │   │       ├── console.txt
+│   │   │       ├── digest.txt
+│   │   │       ├── dropped_off_topic.txt
+│   │   │       ├── files.txt
+│   │   │       └── report.json
+│   │   ├── photo_passport.json
+│   │   ├── sample_titles.txt
+│   │   └── sf_passport.json
+│   ├── helpers.py
+│   ├── netstubs.py
+│   ├── run_all.py
+│   ├── snapshot.py
+│   ├── test_ai_pack.py
+│   ├── test_analysis.py
+│   ├── test_archive.py
+│   ├── test_asof.py
+│   ├── test_bing.py
+│   ├── test_common.py
+│   ├── test_compare_coverage.py
+│   ├── test_ddgs.py
+│   ├── test_events.py
+│   ├── test_federal_register.py
+│   ├── test_filters.py
+│   ├── test_fulltext.py
+│   ├── test_gdelt.py
+│   ├── test_google_news.py
+│   ├── test_human_report.py
+│   ├── test_launch_library.py
+│   ├── test_main.py
+│   ├── test_pages.py
+│   ├── test_passport.py
+│   ├── test_passport_light.py
+│   ├── test_prediction_markets.py
+│   ├── test_reports.py
+│   ├── test_rss.py
+│   ├── test_sources_registry.py
+│   ├── test_textparse.py
+│   └── test_wikipedia.py
+├── ai_pack.py
+├── ai_pack.py.bak
+├── analysis.py
+├── archive.py
+├── asof.py
+├── check_db.py
+├── common.py
+├── compare_coverage.py
+├── compare_reports.py
+├── config.py
+├── create_v8_structure.py
+├── events.py
+├── events.py.bak
+├── filters.py
+├── fulltext.py
+├── human_report.py
+├── main.py
+├── passport.py
+├── passport_light.py
+├── patch_syndication.py
+├── peek_db.py
+├── PROJECT_STATE.md
+├── reports.py
+└── textparse.py

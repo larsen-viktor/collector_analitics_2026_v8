@@ -1,0 +1,127 @@
+{
+  "forecast_question": "Сохранят ли республиканцы контроль над Сенатом США по итогам выборов 3 ноября 2026 года?",
+  "resolution_criterion": "ДА, если по подсчёту Associated Press республиканцы получат контроль над Сенатом по итогам выборов 3 ноября 2026 года (не менее 51 места либо 50 мест при вице-президенте-республиканце). Иначе НЕТ.",
+  "deadline": "2026-11-30",
+  "as_of": "2026-10-01",
+  "geography": "США; источники на английском и русском",
+  "subject": "US Senate elections 2026",
+  "verification_source": "Associated Press, senate.gov",
+  "search_query": "(Senate) (midterms OR \"2026 elections\") (Republicans OR Democrats) (majority OR control OR forecast)",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(Senate) (midterms OR \"2026 elections\") (Republicans OR Democrats) (majority OR control OR forecast)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "ключевые гонки",
+      "lang": "en",
+      "query": "(\"Senate race\" OR \"Senate battleground\") (poll OR polling) (North Carolina OR Maine OR Ohio OR Texas OR Georgia OR Michigan OR Alaska)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "лидеры",
+      "lang": "en",
+      "query": "(Thune OR Schumer) (\"Senate majority\" OR \"Senate control\") (2026)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(Сенат США) (выборы OR промежуточные) (республиканцы OR демократы)"
+    }
+  ],
+  "entities": [
+    "US Senate",
+    "Republicans",
+    "Democrats",
+    "midterm elections",
+    "Thune",
+    "Schumer"
+  ],
+  "aliases": [
+    "Сенат США",
+    "Senate majority"
+  ],
+  "exclude_terms": [],
+  "must_have": [
+    [
+      "senate",
+      "сенат"
+    ],
+    [
+      "republican",
+      "democrat",
+      "majority",
+      "control",
+      "poll",
+      "республиканц",
+      "демократ"
+    ]
+  ],
+  "themes": {
+    "Опросы": [
+      "poll",
+      "polling",
+      "survey",
+      "approval",
+      "generic ballot"
+    ],
+    "Ключевые гонки": [
+      "battleground",
+      "toss-up",
+      "north carolina",
+      "maine",
+      "ohio",
+      "texas",
+      "georgia",
+      "michigan",
+      "alaska"
+    ],
+    "Деньги и реклама": [
+      "fundraising",
+      "ad spending",
+      "super pac"
+    ],
+    "Кандидаты": [
+      "candidate",
+      "nominee",
+      "primary",
+      "retire",
+      "recruit"
+    ],
+    "Экономика и политика": [
+      "inflation",
+      "economy",
+      "tariffs",
+      "trump",
+      "shutdown"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180,
+  "languages": [],
+  "bing_news": false,
+  "desired_data": [],
+  "trusted_domains": [],
+  "research_directions": {
+    "main": [],
+    "additional": [],
+    "background": []
+  },
+  "passport_version": "1.0",
+  "created_at": "2026-12-03T11:40:07.121427+00:00",
+  "passport_id": "us_senate_elections_2026_20261203_114007"
+}

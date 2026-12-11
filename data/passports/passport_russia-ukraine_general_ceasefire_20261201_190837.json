@@ -1,0 +1,130 @@
+{
+  "forecast_question": "Вступит ли до 30 ноября 2026 года в силу общее прекращение огня между Россией и Украиной на всей линии фронта, согласованное обеими сторонами?",
+  "resolution_criterion": "ДА, если до срока Россия и Украина официально подтвердят согласованное общее прекращение огня на всей линии боевого соприкосновения (перемирие или соглашение о прекращении огня). Локальные, гуманитарные, кратковременные, праздничные и частичные (энергетика, отдельный город) перемирия не считаются; переговоры и планы тоже. Иначе НЕТ.",
+  "deadline": "2026-11-30",
+  "as_of": "2026-06-30",
+  "geography": "Россия, Украина, США, ЕС; источники на английском и русском",
+  "subject": "Russia-Ukraine general ceasefire",
+  "verification_source": "официальные заявления правительств России и Украины, ООН",
+  "search_query": "(Russia OR Ukraine) (ceasefire OR truce OR \"peace talks\" OR \"peace deal\")",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(Russia OR Ukraine) (ceasefire OR truce OR \"peace talks\" OR \"peace deal\")",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "переговоры",
+      "lang": "en",
+      "query": "(Zelensky OR Putin) (negotiations OR talks OR summit) (ceasefire OR settlement)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "посредники",
+      "lang": "en",
+      "query": "(Witkoff OR Kushner OR Trump) (Ukraine) (\"peace plan\" OR settlement OR security guarantees)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(Россия OR Украина) (перемирие OR \"прекращение огня\" OR переговоры)"
+    }
+  ],
+  "entities": [
+    "Russia",
+    "Ukraine",
+    "Putin",
+    "Zelensky",
+    "Trump",
+    "NATO",
+    "European Union"
+  ],
+  "aliases": [
+    "Russo-Ukrainian war",
+    "СВО"
+  ],
+  "exclude_terms": [
+    "football",
+    "eurovision",
+    "hockey"
+  ],
+  "must_have": [
+    [
+      "russia",
+      "ukrain",
+      "росси",
+      "украин"
+    ],
+    [
+      "ceasefire",
+      "truce",
+      "peace",
+      "перемир",
+      "прекращение огня",
+      "мир"
+    ]
+  ],
+  "themes": {
+    "Переговоры": [
+      "talks",
+      "negotiations",
+      "summit",
+      "envoy",
+      "mediation"
+    ],
+    "Условия сторон": [
+      "territory",
+      "donbas",
+      "security guarantees",
+      "neutrality",
+      "demands"
+    ],
+    "Боевая обстановка": [
+      "offensive",
+      "front line",
+      "drone",
+      "strike",
+      "advance"
+    ],
+    "Санкции и помощь": [
+      "sanctions",
+      "aid",
+      "weapons",
+      "frozen assets"
+    ],
+    "Позиция США и ЕС": [
+      "trump",
+      "witkoff",
+      "kushner",
+      "european",
+      "nato"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180,
+  "languages": [],
+  "bing_news": false,
+  "desired_data": [],
+  "trusted_domains": [],
+  "research_directions": {
+    "main": [],
+    "additional": [],
+    "background": []
+  },
+  "passport_version": "1.0",
+  "created_at": "2026-12-01T19:08:37.378885+00:00",
+  "passport_id": "russia-ukraine_general_ceasefire_20261201_190837"
+}

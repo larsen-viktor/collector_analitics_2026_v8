@@ -1,0 +1,156 @@
+{
+  "forecast_question": "Получит ли Grand Theft Auto VI награду Game of the Year на церемонии The Game Awards 10 декабря 2026 года?",
+  "resolution_criterion": "По официальному объявлению на церемонии The Game Awards 10 декабря 2026 года награда Game of the Year присуждена игре Grand Theft Auto VI. Любая другая игра-победитель или отсутствие награды это НЕТ.",
+  "deadline": "2026-12-11",
+  "geography": "США (Лос-Анджелес)",
+  "subject": "The Game Awards",
+  "verification_source": "официальный список победителей на thegameawards.com",
+  "search_query": "(\"The Game Awards\" OR \"Grand Theft Auto VI\" OR \"007 First Light\" OR \"Control Resonant\") (poll OR polling OR survey OR approval)",
+  "search_queries": [
+    {
+      "label": "опросы",
+      "lang": "en",
+      "query": "(\"The Game Awards\" OR \"Grand Theft Auto VI\" OR \"007 First Light\" OR \"Control Resonant\") (poll OR polling OR survey OR approval)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "выборы",
+      "lang": "en",
+      "query": "(\"The Game Awards\" OR \"Grand Theft Auto VI\" OR \"007 First Light\" OR \"Control Resonant\") (election OR vote OR ballot OR seats OR results OR turnout)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "кандидаты",
+      "lang": "en",
+      "query": "(\"The Game Awards\" OR \"Grand Theft Auto VI\" OR \"007 First Light\" OR \"Control Resonant\") (candidate OR coalition OR campaign OR nominee OR forecast)",
+      "gdelt_sourcelang": "english"
+    }
+  ],
+  "entities": [
+    "Grand Theft Auto VI",
+    "007 First Light",
+    "Control Resonant",
+    "Phantom Blade Zero",
+    "Resident Evil Requiem"
+  ],
+  "aliases": [
+    "GTA VI",
+    "GTA 6",
+    "Grand Theft Auto 6",
+    "TGA",
+    "TGA 2026",
+    "Game Awards 2026",
+    "Game of the Year",
+    "GOTY",
+    "Geoff Keighley",
+    "Rockstar Games",
+    "Resident Evil 9",
+    "Ocarina of Time",
+    "Peacock Theater"
+  ],
+  "exclude_terms": [
+    "Oscars",
+    "Grammy",
+    "Emmy",
+    "Golden Globes",
+    "BAFTA",
+    "Game Awards 2025"
+  ],
+  "must_have": [
+    [
+      "The Game Awards",
+      "Grand Theft Auto VI",
+      "007 First Light",
+      "Control Resonant",
+      "Phantom Blade Zero",
+      "Resident Evil Requiem",
+      "GTA VI",
+      "GTA 6",
+      "Grand Theft Auto 6",
+      "TGA",
+      "TGA 2026",
+      "Game Awards 2026",
+      "Game of the Year",
+      "GOTY",
+      "Geoff Keighley",
+      "Rockstar Games",
+      "Resident Evil 9",
+      "Ocarina of Time",
+      "Peacock Theater",
+      "nominat",
+      "award",
+      "winner",
+      "Keighley",
+      "Rockstar",
+      "Awards"
+    ],
+    [
+      "poll",
+      "survey",
+      "election",
+      "vote",
+      "ballot",
+      "seats",
+      "coalition",
+      "candidate",
+      "campaign",
+      "опрос",
+      "выбор",
+      "голосован",
+      "мандат",
+      "коалиц",
+      "кандидат"
+    ]
+  ],
+  "themes": {
+    "Опросы": [
+      "poll",
+      "polling",
+      "survey",
+      "approval",
+      "опрос"
+    ],
+    "Кандидаты и партии": [
+      "candidate",
+      "nominee",
+      "party",
+      "coalition",
+      "кандидат",
+      "партия"
+    ],
+    "Правила и суды": [
+      "court",
+      "ruling",
+      "law",
+      "ballot access",
+      "redistricting",
+      "суд"
+    ],
+    "Деньги и реклама": [
+      "fundraising",
+      "ad spending",
+      "donors"
+    ],
+    "Повестка": [
+      "economy",
+      "inflation",
+      "security",
+      "immigration",
+      "экономик"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 90,
+  "as_of": "2026-12-09"
+}

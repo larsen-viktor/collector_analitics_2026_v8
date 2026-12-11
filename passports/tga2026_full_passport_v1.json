@@ -1,0 +1,157 @@
+{
+  "forecast_question": "Получит ли Grand Theft Auto VI награду Game of the Year на церемонии The Game Awards 10 декабря 2026 года?",
+  "resolution_criterion": "ДА, если по официальному объявлению на церемонии The Game Awards 10 декабря 2026 года награда Game of the Year присуждена игре Grand Theft Auto VI. Любая другая игра-победитель или отсутствие награды это НЕТ.",
+  "deadline": "2026-12-11",
+  "as_of": "2026-12-09",
+  "geography": "США (Лос-Анджелес); источники на английском и русском",
+  "subject": "The Game Awards 2026",
+  "verification_source": "официальный список победителей на thegameawards.com",
+  "search_query": "(\"Game Awards\" OR \"The Game Awards\") (\"Game of the Year\" OR GOTY) (\"Grand Theft Auto VI\" OR \"GTA VI\" OR \"GTA 6\")",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(\"Game Awards\" OR \"The Game Awards\") (\"Game of the Year\" OR GOTY) (\"Grand Theft Auto VI\" OR \"GTA VI\" OR \"GTA 6\")",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "фавориты и прогнозы",
+      "lang": "en",
+      "query": "(\"Game Awards\") (nominees OR frontrunner OR predictions OR \"who will win\" OR odds) (\"Game of the Year\")",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "игра: оценки и продажи",
+      "lang": "en",
+      "query": "(\"Grand Theft Auto VI\" OR \"GTA VI\") (review OR Metacritic OR OpenCritic OR score OR sales OR launch)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "жюри и голосование",
+      "lang": "en",
+      "query": "(\"Game Awards\") (jury OR voting OR \"Players' Voice\" OR Keighley OR ceremony)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "русский",
+      "lang": "ru",
+      "query": "(\"The Game Awards\") (номинанты OR \"игра года\" OR прогноз OR GTA)",
+      "gdelt": false
+    }
+  ],
+  "entities": [
+    "The Game Awards",
+    "Geoff Keighley",
+    "Grand Theft Auto VI",
+    "Rockstar Games",
+    "007 First Light",
+    "Control Resonant",
+    "Phantom Blade Zero",
+    "Resident Evil Requiem"
+  ],
+  "aliases": [
+    "TGA",
+    "GTA VI",
+    "GTA 6",
+    "Game of the Year",
+    "GOTY"
+  ],
+  "exclude_terms": [
+    "giveaway",
+    "coupon"
+  ],
+  "must_have": [
+    [
+      "game awards",
+      "grand theft auto",
+      "gta",
+      "rockstar",
+      "keighley",
+      "007 first light",
+      "control resonant",
+      "phantom blade",
+      "resident evil requiem",
+      "игра года"
+    ],
+    [
+      "game of the year",
+      "goty",
+      "nominee",
+      "nominees",
+      "nominations",
+      "award",
+      "awards",
+      "winner",
+      "predictions",
+      "jury",
+      "vote",
+      "voting",
+      "номинант",
+      "игра года",
+      "награда"
+    ]
+  ],
+  "themes": {
+    "Номинации и награды": [
+      "nominee",
+      "nominations",
+      "award",
+      "winner",
+      "goty",
+      "game of the year",
+      "номинант",
+      "награда"
+    ],
+    "Прогнозы и фавориты": [
+      "predictions",
+      "frontrunner",
+      "odds",
+      "favorite",
+      "who will win",
+      "прогноз"
+    ],
+    "GTA VI: оценки и продажи": [
+      "review",
+      "metacritic",
+      "opencritic",
+      "score",
+      "sales",
+      "launch",
+      "gta"
+    ],
+    "Конкуренты": [
+      "007 first light",
+      "control resonant",
+      "phantom blade",
+      "resident evil"
+    ],
+    "Жюри и голосование": [
+      "jury",
+      "voting",
+      "vote",
+      "players' voice",
+      "keighley"
+    ],
+    "Церемония": [
+      "ceremony",
+      "show",
+      "premiere",
+      "performance",
+      "trailer",
+      "world premiere"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 90
+}

@@ -1,0 +1,174 @@
+{
+  "forecast_question": "Получит ли правый блок (Умеренные, Христианские демократы, Либералы и Шведские демократы) не менее 175 из 349 мест в риксдаге по итогам выборов 13 сентября 2026 года?",
+  "resolution_criterion": "По окончательным результатам Избирательного управления Швеции четыре партии (Умеренные, Христианские демократы, Либералы, Шведские демократы) в сумме получат не менее 175 мест в риксдаге. Любой результат ниже 175 это НЕТ.",
+  "deadline": "2026-09-30",
+  "geography": "Швеция",
+  "subject": "Swedish election",
+  "verification_source": "Избирательное управление Швеции (val.se), риксдаг (riksdagen.se)",
+  "search_query": "(\"Swedish election\" OR Kristersson OR Åkesson OR Busch) (poll OR polling OR survey OR approval)",
+  "search_queries": [
+    {
+      "label": "опросы",
+      "lang": "en",
+      "query": "(\"Swedish election\" OR Kristersson OR Åkesson OR Busch) (poll OR polling OR survey OR approval)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "выборы",
+      "lang": "en",
+      "query": "(\"Swedish election\" OR Kristersson OR Åkesson OR Busch) (election OR vote OR ballot OR seats OR results OR turnout)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "кандидаты",
+      "lang": "en",
+      "query": "(\"Swedish election\" OR Kristersson OR Åkesson OR Busch) (candidate OR coalition OR campaign OR nominee OR forecast)",
+      "gdelt_sourcelang": "english"
+    },
+    {
+      "label": "опросы (ru)",
+      "lang": "ru",
+      "query": "(\"Swedish election\" OR Kristersson OR Åkesson OR Busch) (опрос OR рейтинг OR социология)",
+      "gdelt": false
+    },
+    {
+      "label": "выборы (ru)",
+      "lang": "ru",
+      "query": "(\"Swedish election\" OR Kristersson OR Åkesson OR Busch) (выборы OR голосование OR мандаты OR коалиция)",
+      "gdelt": false
+    }
+  ],
+  "entities": [
+    "Kristersson",
+    "Åkesson",
+    "Busch",
+    "Mohamsson",
+    "Andersson"
+  ],
+  "aliases": [
+    "Riksdag",
+    "riksdagsval",
+    "Tidö Agreement",
+    "Tidö parties",
+    "Moderates",
+    "Sweden Democrats",
+    "Christian Democrats",
+    "Liberals",
+    "Valmyndigheten",
+    "Swedish Election Authority"
+  ],
+  "exclude_terms": [
+    "hockey",
+    "football",
+    "Allsvenskan",
+    "Eurovision",
+    "ABBA",
+    "IKEA",
+    "CDU",
+    "Canada",
+    "Australia"
+  ],
+  "must_have": [
+    [
+      "Swedish election",
+      "Kristersson",
+      "Åkesson",
+      "Busch",
+      "Mohamsson",
+      "Andersson",
+      "Riksdag",
+      "riksdagsval",
+      "Tidö Agreement",
+      "Tidö parties",
+      "Moderates",
+      "Sweden Democrats",
+      "Christian Democrats",
+      "Liberals",
+      "Valmyndigheten",
+      "Swedish Election Authority",
+      "Sweden",
+      "Swedish",
+      "Sverige"
+    ],
+    [
+      "poll",
+      "survey",
+      "election",
+      "vote",
+      "ballot",
+      "seats",
+      "coalition",
+      "candidate",
+      "campaign",
+      "опрос",
+      "выбор",
+      "голосован",
+      "мандат",
+      "коалиц",
+      "кандидат"
+    ]
+  ],
+  "themes": {
+    "Опросы": [
+      "poll",
+      "polling",
+      "survey",
+      "approval",
+      "опрос"
+    ],
+    "Кандидаты и партии": [
+      "candidate",
+      "nominee",
+      "party",
+      "coalition",
+      "кандидат",
+      "партия"
+    ],
+    "Правила и суды": [
+      "court",
+      "ruling",
+      "law",
+      "ballot access",
+      "redistricting",
+      "суд"
+    ],
+    "Деньги и реклама": [
+      "fundraising",
+      "ad spending",
+      "donors"
+    ],
+    "Повестка": [
+      "economy",
+      "inflation",
+      "security",
+      "immigration",
+      "экономик"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": [],
+  "source_settings": {},
+  "evidence_for": [],
+  "evidence_against": [],
+  "historical_reference_group": "",
+  "collection_days": 180,
+  "as_of": "2026-08-15",
+  "languages": [],
+  "bing_news": false,
+  "desired_data": [],
+  "trusted_domains": [],
+  "research_directions": {
+    "main": [],
+    "additional": [],
+    "background": []
+  },
+  "passport_version": "1.0",
+  "created_at": "2026-12-09T12:09:56.889320+00:00",
+  "passport_id": "swedish_election_20261209_120956"
+}
